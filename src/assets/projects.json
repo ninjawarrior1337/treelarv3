@@ -1,5 +1,14 @@
 [
   {
+    "title": "Maizou",
+    "description": "Real-ESRGAN (SRVGGNetCompact + RRDBNet) inference in Rust on Burn",
+    "img": "https://raw.githubusercontent.com/ninjawarrior1337/maizou/refs/heads/main/assets/logo.png",
+    "links": [
+      "Website=https://maizou.treelar.xyz",
+      "GitHub=https://github.com/ninjawarrior1337/maizou"
+    ]
+  },
+  {
     "title": "Hanamaru",
     "description": "A Go-based **discord bot** with a bunch of Japanese-learning utilities and a spoonful of useless image editing features.\n",
     "img": "/assets/projects/hanamaru.png",
