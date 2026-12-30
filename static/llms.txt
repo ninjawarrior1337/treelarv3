@@ -26,6 +26,10 @@ Treelar is a software developer who writes code and is currently learning Japane
 
 ## Projects
 
+### Natsumi
+A small image viewer with quick edits (crop, draw, write text, and a security blur that can't be undone), written in Rust on the Rune GPU UI framework. It never changes the opened file.
+- Source: https://git.treelar.xyz/ninjawarrior1337/natsumi
+
 ### Hanamaru
 A Go-based Discord bot with Japanese-learning utilities and image editing features.
 - Go package: https://pkg.go.dev/github.com/ninjawarrior1337/hanamaru-go
