@@ -1,7 +1,7 @@
 [
   {
     "title": "Natsumi",
-    "description": "A small image viewer with quick edits: crop, draw, write text and a **security blur** that can't be undone. Written in Rust on [Rune](https://github.com/anomalyco/rune), and it never changes the file you opened.",
+    "description": "An image viewer written in Rust with [Rune](https://github.com/anomalyco/rune). Can also crop, draw, add text and blur stuff out.",
     "img": "https://git.treelar.xyz/ninjawarrior1337/natsumi/raw/branch/main/packaging/icons/hicolor/512x512/apps/natsumi.png",
     "links": ["Source=https://git.treelar.xyz/ninjawarrior1337/natsumi"]
   },
